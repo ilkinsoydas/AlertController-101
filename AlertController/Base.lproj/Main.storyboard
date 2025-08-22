@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="AlertController" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="email" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z7K-7s-OcY">
+                                <rect key="frame" x="16" y="118" width="361" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="KM9-8a-UHR">
+                                <rect key="frame" x="16" y="179" width="361" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="password again" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="NB8-RA-WeI">
+                                <rect key="frame" x="16" y="241" width="361" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" misplaced="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yg5-TN-eyv">
+                                <rect key="frame" x="155" y="325" width="82" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Sign up"/>
+                                <connections>
+                                    <action selector="signUpButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="3Oe-Ol-dFm"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="KM9-8a-UHR" firstAttribute="top" secondItem="Z7K-7s-OcY" secondAttribute="bottom" constant="27" id="1is-Ek-lgf"/>
+                            <constraint firstItem="KM9-8a-UHR" firstAttribute="leading" secondItem="NB8-RA-WeI" secondAttribute="leading" id="AF4-Tc-3xf"/>
+                            <constraint firstItem="yg5-TN-eyv" firstAttribute="top" secondItem="NB8-RA-WeI" secondAttribute="bottom" constant="50" id="C1G-3j-j7c"/>
+                            <constraint firstItem="Z7K-7s-OcY" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" id="P2n-ZB-3Lh"/>
+                            <constraint firstItem="yg5-TN-eyv" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="155" id="QB6-qa-sAj"/>
+                            <constraint firstItem="KM9-8a-UHR" firstAttribute="trailing" secondItem="NB8-RA-WeI" secondAttribute="trailing" id="SD6-kM-zpR"/>
+                            <constraint firstItem="Z7K-7s-OcY" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="cBm-pc-0kt"/>
+                            <constraint firstItem="Z7K-7s-OcY" firstAttribute="leading" secondItem="KM9-8a-UHR" secondAttribute="leading" id="o1c-Br-6mV"/>
+                            <constraint firstItem="NB8-RA-WeI" firstAttribute="centerX" secondItem="yg5-TN-eyv" secondAttribute="centerX" id="t2m-zd-yPj"/>
+                            <constraint firstItem="Z7K-7s-OcY" firstAttribute="trailing" secondItem="8bC-Xf-vdC" secondAttribute="trailingMargin" id="tMQ-bj-X5I"/>
+                            <constraint firstItem="NB8-RA-WeI" firstAttribute="top" secondItem="KM9-8a-UHR" secondAttribute="bottom" constant="28" id="tpi-RS-845"/>
+                            <constraint firstItem="Z7K-7s-OcY" firstAttribute="trailing" secondItem="KM9-8a-UHR" secondAttribute="trailing" id="v0n-g3-ew2"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="emailTextField" destination="Z7K-7s-OcY" id="gio-rl-jMU"/>
+                        <outlet property="passwordAgainTextField" destination="NB8-RA-WeI" id="HWf-Dn-J0v"/>
+                        <outlet property="passwordTextField" destination="KM9-8a-UHR" id="z3q-tn-nCU"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="130.53435114503816" y="-27.464788732394368"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
